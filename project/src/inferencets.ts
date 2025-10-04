@@ -14,3 +14,10 @@ type chaiOrder = {
     sugar : number, 
     strong : boolean
 }
+function makeChai(order : chaiOrder) {
+    console.log(order);
+}
+
+function serverChai(order : chaiOrder) {
+    console.log(order);
+}
