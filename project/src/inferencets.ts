@@ -21,3 +21,20 @@ function makeChai(order : chaiOrder) {
 function serverChai(order : chaiOrder) {
     console.log(order);
 }
+
+// type teaRecipe = {
+//     water : number,
+//     milk : number
+// }
+
+// class masalaChai implements teaRecipe {
+//     water = 100;
+//     milk = 50;
+// }
+
+//or 
+
+interface teaRecipe  {
+    water : number,
+    milk : number
+}
