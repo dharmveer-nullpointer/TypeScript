@@ -38,3 +38,17 @@ interface teaRecipe  {
     water : number,
     milk : number
 }
+
+class masalaChai implements teaRecipe {
+    water = 100;
+    milk = 50;
+}
+
+interface cupSize { 
+    size : "small" | "large";
+}
+
+
+class chai implements cupSize {
+    size : "small" | "large" = "large";
+}
