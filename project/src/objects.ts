@@ -53,3 +53,17 @@ type User = {
     username : string,
     password : string
 }
+
+const u : User = {
+    username : "chaicode",
+    password : "123"
+}
+
+type Item = {name : string, quantity: number};
+type address = {street : string, pin : number}
+
+type Order = {
+    id : string,
+    items : Item[],
+    address : address
+}
