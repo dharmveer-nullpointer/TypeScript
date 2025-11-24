@@ -67,3 +67,18 @@ type Order = {
     items : Item[],
     address : address
 }
+
+type Chai = {
+    name :string,
+    price : number,
+    isHot : boolean 
+} 
+
+const updateChai = (updates : Partial<Chai>) => {
+    console.log("updating chai with", updates);
+
+}
+
+updateChai({price : 25});
+
+
