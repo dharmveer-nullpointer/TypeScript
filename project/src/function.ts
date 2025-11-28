@@ -18,4 +18,24 @@ function makeOrder(order : string) {
 
 function logChai():void {
     console.log("chai is ready");
+} 
+
+//optional parameter and defult parameter
+
+// function orderChai(type ? : string) {
+
+// }
+
+
+function orderChai(type : string = 'masala') {
+    
+}
+
+
+function createChai(order : {
+    type : string;
+    sugar : number,
+    size : "small" | "larger"
+}):number {
+    return 45;
 }
