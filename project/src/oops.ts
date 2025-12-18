@@ -12,3 +12,20 @@ class Chai {
         console.log(this)
     }
 }
+
+const masalaChai = new Chai("adark")
+
+
+//acess modifiers
+
+class chai {
+    public flavour : string = 'masalachai'
+
+    private screteIngredients = 'cardamon'
+
+    reveal() {
+        return this.screteIngredients
+    }
+
+   
+}
