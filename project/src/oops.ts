@@ -29,3 +29,14 @@ class chai {
 
    
 }
+
+const c = new chai()
+ class shop {
+    protected shopName = 'chai cornner' 
+ }
+class Branch extends shop {
+    getname() {
+        return this.shopName
+    }
+
+}
