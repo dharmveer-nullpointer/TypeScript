@@ -40,3 +40,23 @@ class Branch extends shop {
     }
 
 }
+
+
+class Wallet {
+    #balance = 100
+
+    getbalance() {
+        return this.#balance
+    }
+
+}
+
+const w = new Wallet()
+
+class cup {
+    readonly capacity:number = 250
+
+    constructor(capacity: number) {
+        this.capacity = capacity
+    }
+}
