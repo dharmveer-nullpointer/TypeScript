@@ -60,3 +60,18 @@ class cup {
         this.capacity = capacity
     }
 }
+
+//controlled gates
+
+class modernchai {
+    private _sugar = 2
+
+    get sugar () {
+        return this._sugar
+    }
+
+    set sugar(value: number) {
+        if (value > 5) throw new Error("too sweet")
+        this._sugar = value
+    }
+}
