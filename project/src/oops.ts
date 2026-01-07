@@ -75,3 +75,12 @@ class modernchai {
         this._sugar = value
     }
 }
+const c = new modernchai()
+c.sugar = 3
+
+
+class ekchai {
+    static shopname = 'dhamicafe'
+
+    constructor (public flavour:string) {}
+}
