@@ -84,3 +84,15 @@ class ekchai {
 
     constructor (public flavour:string) {}
 }
+console.log(ekchai.shopname);
+
+//abstract class
+
+abstract class Drink {
+    abstract make(): void 
+}
+class Mychai extends Drink {
+    make() {
+        console.log('brewing chai')
+    }
+}
