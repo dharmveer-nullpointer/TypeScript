@@ -12,3 +12,16 @@ interface Shop {
     readonly id : number,
     name : string
 }
+
+const s: Shop = {id : 1, name : 'Chaicode caffe'}
+// s.id = 2
+
+interface DiscountCalculator {
+    (price: number): number
+}
+const apply50: DiscountCalculator = (p) => p * 0.5;
+
+interface TeaMachine {
+    start(): void
+    stop(): void
+}
