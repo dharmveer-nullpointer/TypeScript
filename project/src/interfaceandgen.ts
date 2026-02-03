@@ -25,3 +25,18 @@ interface TeaMachine {
     start(): void
     stop(): void
 }
+
+const machine : TeaMachine = {
+    start() {
+        console.log("start")
+    },
+    stop() {
+        console.log("stop")
+    }
+} 
+
+//index signature
+
+interface ChaiRatings {
+    [flavor : string] : number
+}
