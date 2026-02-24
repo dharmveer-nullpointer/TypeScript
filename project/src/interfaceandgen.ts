@@ -40,3 +40,27 @@ const machine : TeaMachine = {
 interface ChaiRatings {
     [flavor : string] : number
 }
+
+const ratings: ChaiRatings = {
+    masala : 4.5,
+    ginger : 4.5,
+}
+
+interface user {
+    name :string
+}
+
+interface user {
+    age : number
+}
+
+const u : user = {
+    name : 'hitesh',
+    age : 45
+}
+
+interface a {a: string}
+interface b {b: string}
+
+interface c extends a,b {}
+
