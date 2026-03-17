@@ -21,4 +21,13 @@ function isApiUser(obj : unknown): obj is ApiUser {
         typeof candidate.name === 'string' &&
         (candidate.role === 'admin' ||candidate.role === 'user' ||candidate.role === 'superadmin')
     )
+};
+
+function parseUser(data: unknown): ApiUser | string {
+    if (isApiUser(data)) {
+        return data;
+    }
+    return 'invalid data';
 }
+
+parseUser(rawResponse);
